@@ -10,7 +10,7 @@ An intelligent n8n automation workflow that automatically categorizes Gmail emai
 
 This workflow monitors incoming Gmail messages, analyzes the email subject, sender, and content using Google Gemini, then automatically applies the appropriate Gmail label. It also supports categorizing existing emails already present in the inbox.
 
-![Workflow](assets/screenshots/workflow.png)
+![Workflow](assets/workflow.png)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -80,15 +80,15 @@ Organized Inbox
 
 Workflow Overview
 
-![Workflow](assets/screenshots/workflow.png)
+![Workflow](assets/workflow.png)
 
 AI Text Classifier
 
-![Text Classifier](assets/screenshots/text-classifier.png)
+![Text Classifier](assets/text-classifier.png)
 
 Organized Gmail Inbox
 
-![Inbox Output](assets/screenshots/output.png)
+![Inbox Output](assets/output.png)
 
 
 💡 Future Improvements
